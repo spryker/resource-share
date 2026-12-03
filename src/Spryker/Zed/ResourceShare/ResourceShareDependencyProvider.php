@@ -63,6 +63,8 @@ class ResourceShareDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\ResourceShareExtension\Dependency\Plugin\ResourceShareZedActivatorStrategyPluginInterface>
      */
     protected function getResourceShareActivatorStrategyPlugins(): array
