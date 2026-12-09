@@ -234,7 +234,7 @@ class ResourceShareFacadeTest extends Unit
     }
 
     /**
-     * @skip This test was temporarily skipped due to flikerness.
+     * @skip This test was temporarily skipped due to flakiness.
      *
      * @return void
      */

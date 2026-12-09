@@ -7,12 +7,11 @@
 
 namespace Spryker\Client\ResourceShare\Zed;
 
-use Everon\Component\Factory\Tests\Unit\Doubles\AbstractStub;
 use Generated\Shared\Transfer\ResourceShareRequestTransfer;
 use Generated\Shared\Transfer\ResourceShareResponseTransfer;
 use Spryker\Client\ResourceShare\Dependency\Client\ResourceShareToZedRequestClientInterface;
 
-class ResourceShareStub extends AbstractStub implements ResourceShareStubInterface
+class ResourceShareStub implements ResourceShareStubInterface
 {
     /**
      * @var \Spryker\Client\ResourceShare\Dependency\Client\ResourceShareToZedRequestClientInterface
